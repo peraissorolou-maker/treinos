@@ -1,0 +1,4 @@
+*.zip
+backup-*.json
+*backup*.json
+app-treinos/

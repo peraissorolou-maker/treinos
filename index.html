@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-tema="escuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Treinos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+  <a class="pular-para-conteudo" href="#conteudo">Pular para o conteúdo</a>
+
+  <header class="topo">
+    <div class="topo-interno vidro">
+      <span class="marca">Treinos</span>
+
+      <!-- No computador fica no topo; no celular vira a barra fixa de baixo (ver style.css) -->
+      <nav class="menu" aria-label="Menu principal">
+        <a href="#painel" data-tela="painel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="2"/><rect x="14" y="3" width="7" height="5" rx="2"/><rect x="14" y="12" width="7" height="9" rx="2"/><rect x="3" y="16" width="7" height="5" rx="2"/></svg>
+          <span>Painel</span>
+        </a>
+        <a href="#treinos" data-tela="treinos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 7v10M17.5 7v10M3.5 9.5v5M20.5 9.5v5M6.5 12h11"/></svg>
+          <span>Treinos</span>
+        </a>
+        <a href="#plano" data-tela="plano">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="3"/><path d="M8 3v4M16 3v4M4 10h16M8.500 15l2.500 2 4.500-4"/></svg>
+          <span>Plano</span>
+        </a>
+        <a href="#corrida" data-tela="corrida">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="15" cy="4.5" r="2"/><path d="M11 21l2-5-3-3 2-5 3 3 4 1M12 8L8 9l-1.500 3M9 15l-2 3H3.500"/></svg>
+          <span>Corrida</span>
+        </a>
+        <a href="#metas" data-tela="metas">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></svg>
+          <span>Metas</span>
+        </a>
+        <a href="#corpo" data-tela="corpo">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.500-4.600-7.500-10.200A4.200 4.200 0 0 1 12 7.200a4.200 4.200 0 0 1 7.500 2.600C19.500 15.400 12 20 12 20z"/></svg>
+          <span>Corpo</span>
+        </a>
+      </nav>
+
+      <div class="topo-botoes">
+      <button type="button" id="botao-tema" class="botao-icone" data-acao="alternar-tema" aria-label="Mudar para o modo claro"></button>
+      <button type="button" class="botao botao-suave" data-acao="abrir-dados">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5.500" rx="7.500" ry="3"/><path d="M4.500 5.500v13c0 1.700 3.400 3 7.500 3s7.500-1.300 7.500-3v-13M4.500 12c0 1.700 3.400 3 7.500 3s7.500-1.300 7.500-3"/></svg>
+        <span>Dados</span>
+      </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="conteudo" class="conteudo" tabindex="-1">
+    <div id="avisos"></div>
+    <div id="tela"></div>
+    <noscript><p class="cartao vidro">Ative o JavaScript para usar o app.</p></noscript>
+  </main>
+
+  <!-- Janela usada por formulários, detalhes do dia, menu de dados e comemorações -->
+  <dialog id="janela" class="janela vidro" aria-labelledby="titulo-janela"></dialog>
+  <!-- Janela separada para pedir confirmação (pode abrir por cima da outra) -->
+  <dialog id="confirmacao" class="janela janela-pequena vidro" aria-labelledby="titulo-confirmacao"></dialog>
+
+  <div id="recado" class="recado" role="status" aria-live="polite"></div>
+  <div id="dica" class="dica" aria-hidden="true"></div>
+
+  <input type="file" id="arquivo-backup" accept=".json,application/json" hidden>
+
+  <script src="musculos.js?v=2"></script>
+  <script src="plano.js?v=2"></script>
+  <script src="temporizador.js?v=2"></script>
+  <script src="app.js?v=2"></script>
+</body>
+</html>
